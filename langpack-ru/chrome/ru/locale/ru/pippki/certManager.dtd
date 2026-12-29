@@ -48,7 +48,7 @@
 <!ENTITY certmgr.tokenname                    "Устройства безопасности">
 <!ENTITY certmgr.begins                       "Действителен с">
 <!ENTITY certmgr.expires                      "Истекает">
-<!ENTITY certmgr.email                        "E-mail адреса">
+<!ENTITY certmgr.email                        "Адрес электронной почты">
 <!ENTITY certmgr.serial                       "Серийный номер">
 
 <!ENTITY certmgr.close.label                  "Закрыть">
@@ -56,7 +56,7 @@
 <!ENTITY certmgr.view2.label                  "Просмотр…">
 <!ENTITY certmgr.view2.accesskey              "П">
 <!ENTITY certmgr.edit3.label                  "Изменить доверие…">
-<!ENTITY certmgr.edit3.accesskey              "Р">
+<!ENTITY certmgr.edit3.accesskey              "И">
 <!ENTITY certmgr.export.label                 "Экспорт…">
 <!ENTITY certmgr.export.accesskey             "э">
 <!ENTITY certmgr.delete2.label                "Удалить…">
@@ -72,11 +72,11 @@
 <!ENTITY certmgr.details.label                "Поля сертификата">
 <!ENTITY certmgr.details.accesskey            "П">
 <!ENTITY certmgr.fields.label                 "Значение поля">
-<!ENTITY certmgr.fields.accesskey             "М">
+<!ENTITY certmgr.fields.accesskey             "З">
 <!ENTITY certmgr.hierarchy.label              "Иерархия сертификатов">
 <!ENTITY certmgr.hierarchy.accesskey2         "х">
 <!ENTITY certmgr.addException.label           "Добавить исключение…">
-<!ENTITY certmgr.addException.accesskey       "ю">
+<!ENTITY certmgr.addException.accesskey       "и">
 
 <!ENTITY exceptionMgr.title                   "Добавить исключение безопасности">
 <!ENTITY exceptionMgr.exceptionButton.label   "Подтвердить исключение безопасности">

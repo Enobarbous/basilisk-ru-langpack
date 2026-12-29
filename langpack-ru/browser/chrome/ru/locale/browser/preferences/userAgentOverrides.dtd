@@ -1,0 +1,27 @@
+<!-- This Source Code Form is subject to the terms of the Mozilla Public
+   - License, v. 2.0. If a copy of the MPL was not distributed with this
+   - file, You can obtain one at http://mozilla.org/MPL/2.0/. -->
+
+<!ENTITY userAgentOverrides.title        "User Agent для конкретных сайтов">
+<!ENTITY userAgentOverrides.width        "52em">
+<!ENTITY userAgentOverrides.closeKey     "w">
+<!ENTITY userAgentOverrides.instructions "Введите домен и User Agent, чтобы добавить новое переопределение, или отредактируйте существующее переопределение.">
+<!ENTITY overrideDomain.label            "Домен:">
+<!ENTITY overrideDomain.accesskey        "Д">
+<!ENTITY overrideUserAgent.label         "User Agent:">
+<!ENTITY overrideUserAgent.accesskey     "U">
+<!ENTITY overrideDomainColumn.label      "Домен">
+<!ENTITY overrideUserAgentColumn.label   "User Agent">
+<!ENTITY overrideSourceColumn.label      "Источник">
+<!ENTITY newOverride.label               "Добавить">
+<!ENTITY newOverride.accesskey           "о">
+<!ENTITY saveOverride.label              "Сохранить">
+<!ENTITY saveOverride.accesskey          "С">
+<!ENTITY removeOverride.label            "Удалить">
+<!ENTITY removeOverride.accesskey        "У">
+<!ENTITY restoreOverride.label           "Восстановить">
+<!ENTITY restoreOverride.accesskey       "В">
+<!ENTITY removeAllOverrides.label        "Удалить все пользовательские переопределения…">
+<!ENTITY removeAllOverrides.accesskey    "п">
+<!ENTITY closeOverrides.label            "Закрыть">
+<!ENTITY closeOverrides.accesskey        "З">

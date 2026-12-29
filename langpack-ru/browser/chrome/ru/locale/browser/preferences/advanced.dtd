@@ -44,9 +44,17 @@
 <!ENTITY connectionSettings.label        "Настроить…">
 <!ENTITY connectionSettings.accesskey    "с">
 
+<!ENTITY enableGopher.label              "Включить поддержку протокола Gopher">
+<!ENTITY enableGopher.accesskey          "G">
+
 <!ENTITY DNS.label                       "DNS">
-<!ENTITY enableDNSPrefetch.label "Предварительная загрузка DNS-запросов">
-<!ENTITY enableDNSPrefetch.accesskey "П">
+<!ENTITY enableDNSPrefetch.label         "Предварительная загрузка DNS-запросов">
+<!ENTITY enableDNSPrefetch.accesskey     "П">
+
+<!ENTITY userAgentGroup.label            "User Agent">
+<!ENTITY userAgentOverrides.description  "Настройте, какой User Agent браузер будет передавать определённым сайтам">
+<!ENTITY userAgentOverrides.label        "Управление…">
+<!ENTITY userAgentOverrides.accesskey    "У">
 
 <!ENTITY cacheTab.label                  "Кэш">
 

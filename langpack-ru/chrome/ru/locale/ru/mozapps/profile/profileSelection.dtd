@@ -14,7 +14,7 @@
 
 <!ENTITY            availprofiles.label    "Доступные профили">
 
-<!ENTITY            newButton.label        "Создать">
+<!ENTITY            newButton.label        "Создать…">
 <!ENTITY            newButton.accesskey    "з">
 <!ENTITY            renameButton.label     "Переименовать…">
 <!ENTITY            renameButton.accesskey "е">
