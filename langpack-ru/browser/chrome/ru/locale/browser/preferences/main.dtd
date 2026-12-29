@@ -42,4 +42,6 @@
 <!ENTITY useFirefoxSync.label         "Совет: При этом используются отдельные профили. Используйте Синхронизацию для обмена между ними данными.">
 <!ENTITY getStarted.label             "Начать использовать Sync…">
 
-<!ENTITY e10sEnabled.label "Включить мультипроцесс в &brandShortName;">
+<!ENTITY e10sEnabled.label                "Включить мультипроцесс в &brandShortName;">
+<!ENTITY animateBrowserInterface.label    "Анимировать интерфейс браузера">
+<!ENTITY showReloadStopInAddressBar.label "Показывать кнопки «Остановить» и «Перезагрузить» в адресной строке">

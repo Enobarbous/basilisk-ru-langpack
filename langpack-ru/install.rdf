@@ -3,7 +3,7 @@
     <Description about="urn:mozilla:install-manifest">
         <em:id>langpack-ru@basilisk.browser</em:id>
         <em:name>Russian (RU) Language Pack</em:name>
-        <em:version>2026.01.23</em:version>
+        <em:version>2026.12.20</em:version>
         <em:type>8</em:type>
         <em:creator>Enobarbous</em:creator>
         <em:targetApplication>
